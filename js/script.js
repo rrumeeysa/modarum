@@ -314,6 +314,124 @@ function setupFilters() {
     filterProducts();
 }
 
+function setupFavorites() {
+    let favorites =
+        JSON.parse(localStorage.getItem("modarumFavorites")) || [];
+
+    const productCards = document.querySelectorAll(".collection-card");
+
+    productCards.forEach(card => {
+        if (card.querySelector(".favorite-button")) {
+            return;
+        }
+
+        const productUrl = new URL(
+            card.getAttribute("href"),
+            window.location.href
+        );
+
+        const slug = productUrl.searchParams.get("urun");
+
+        const favoriteButton = document.createElement("button");
+
+        favoriteButton.type = "button";
+        favoriteButton.className = "favorite-button";
+        favoriteButton.textContent =
+            favorites.includes(slug) ? "♥" : "♡";
+        favoriteButton.setAttribute(
+            "aria-label",
+            "Favorilere ekle veya çıkar"
+        );
+
+        favoriteButton.addEventListener("click", event => {
+            event.preventDefault();
+            event.stopPropagation();
+
+            if (favorites.includes(slug)) {
+                favorites = favorites.filter(item => item !== slug);
+                favoriteButton.textContent = "♡";
+            } else {
+                favorites.push(slug);
+                favoriteButton.textContent = "♥";
+            }
+
+            localStorage.setItem(
+                "modarumFavorites",
+                JSON.stringify(favorites)
+            );
+        });
+
+        card.appendChild(favoriteButton);
+    });
+
+    const favoriteGrid = document.querySelector("#favoriteGrid");
+    const emptyFavorites = document.querySelector("#emptyFavorites");
+
+    if (!favoriteGrid) {
+        return;
+    }
+
+    favoriteGrid.innerHTML = "";
+
+    favorites.forEach(slug => {
+        const product = products[slug];
+
+        if (!product) {
+            return;
+        }
+
+        const card = document.createElement("a");
+
+        card.className = "collection-card";
+        card.href = `urun-detay.html?urun=${slug}`;
+
+        card.innerHTML = `
+            <img src="${product.imageOne}" alt="${product.name}">
+
+            <button
+                class="favorite-button favorite-remove"
+                type="button">
+                ♥
+            </button>
+
+            <div>
+                <small>${product.category}</small>
+                <h2>${product.name}</h2>
+                <p>${product.price.toFixed(2)} TL</p>
+            </div>
+        `;
+
+        card.querySelector(".favorite-remove").addEventListener(
+            "click",
+            event => {
+                event.preventDefault();
+                event.stopPropagation();
+
+                favorites = favorites.filter(item => item !== slug);
+
+                localStorage.setItem(
+                    "modarumFavorites",
+                    JSON.stringify(favorites)
+                );
+
+                card.remove();
+
+                if (!favoriteGrid.children.length) {
+                    emptyFavorites.style.display = "block";
+                }
+            }
+        );
+
+        favoriteGrid.appendChild(card);
+    });
+
+    if (emptyFavorites) {
+        emptyFavorites.style.display =
+            favorites.length ? "none" : "block";
+    }
+}
+
+
 function setupProductDetail() {
     const detailImage = document.querySelector("#detailImageOne");
 
@@ -549,4 +667,5 @@ document.addEventListener("DOMContentLoaded", () => {
     setupPaymentForm();
     setupContactForm();
     setupTheme();
+    setupFavorites();
 });
