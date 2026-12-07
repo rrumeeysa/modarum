@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModaRum | Sepetim</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <button
+            id="menuButton"
+            class="menu-button"
+            type="button"
+            aria-label="Menüyü aç">
+            ☰
+        </button>
+
+        <a href="index.html" class="logo">ModaRum</a>
+
+        <div class="header-actions">
+            <button
+    id="themeButton"
+    class="theme-button"
+    type="button"
+    aria-label="Karanlık modu aç">
+    ☾
+</button>
+
+    <button
+        id="searchButton"
+        type="button"
+        aria-label="Ürün ara">
+        ⌕
+    </button>
+
+    <a href="favoriler.html" aria-label="Favoriler">
+    ♡
+</a>
+
+    <a
+        href="sepet.html"
+        aria-label="Sepetim">
+        🛒
+    </a>
+</div>
+
+
+        <ul id="navLinks" class="nav-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="urunler.html">Koleksiyon</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+            <li><a class="active" href="sepet.html">Sepetim</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-title">
+        <p>MODARUM</p>
+        <h1>Sepetim</h1>
+        <span>Seçtiğiniz ürünleri kontrol edin.</span>
+    </section>
+
+    <section class="cart-layout">
+        <div class="cart-products">
+            <div class="cart-header">
+                <h2>Ürünleriniz</h2>
+                <a href="urunler.html">Alışverişe devam et</a>
+            </div>
+
+            <div id="cartItems">
+                <!-- Sepet ürünleri JavaScript ile oluşturulacak -->
+            </div>
+        </div>
+
+        <aside class="cart-summary">
+            <h2>Sipariş Özeti</h2>
+
+            <div class="summary-row">
+                <span>Ürünler toplamı</span>
+                <strong id="cartTotal">0,00 TL</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Kargo</span>
+                <strong>Ücretsiz</strong>
+            </div>
+
+            <hr>
+
+            <div class="summary-total">
+                <span>Toplam</span>
+                <strong id="summaryTotal">0,00 TL</strong>
+            </div>
+
+            <button
+                id="clearCart"
+                class="clear-cart-button"
+                type="button">
+                Sepeti Temizle
+            </button>
+
+            <button
+                id="confirmCart"
+                class="confirm-cart-button"
+                type="button">
+                Sepeti Onayla
+            </button>
+        </aside>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <strong>ModaRum</strong>
+    <span>&copy; 2026 ModaRum. Tüm hakları saklıdır.</span>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModaRum | Yeni Sezon</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Ana menü">
+
+            <button
+                id="menuButton"
+                class="menu-button"
+                type="button"
+                aria-label="Menüyü aç">
+                ☰
+            </button>
+
+            <a href="index.html" class="logo">ModaRum</a>
+
+            <div class="header-actions">
+                <button
+    id="themeButton"
+    class="theme-button"
+    type="button"
+    aria-label="Karanlık modu aç">
+    ☾
+</button>
+
+    <button
+        id="searchButton"
+        type="button"
+        aria-label="Ürün ara">
+        ⌕
+    </button>
+
+    <a href="favoriler.html" aria-label="Favoriler">
+    ♡
+</a>
+
+
+    <a
+        href="sepet.html"
+        aria-label="Sepetim">
+        🛒
+    </a>
+</div>
+
+
+            <ul id="navLinks" class="nav-links">
+                <li>
+                    <a class="active" href="index.html">
+                        Ana Sayfa
+                    </a>
+                </li>
+
+                <li>
+                    <a href="urunler.html">
+                        Koleksiyon
+                    </a>
+                </li>
+
+                <li>
+                    <a href="hakkimizda.html">
+                        Hakkımızda
+                    </a>
+                </li>
+
+                <li>
+                    <a href="iletisim.html">
+                        İletişim
+                    </a>
+                </li>
+
+                <li>
+                    <a href="sepet.html">
+                        Sepetim
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section
+            class="hero-slider"
+            aria-label="ModaRum sezon görselleri">
+
+            <article class="slide active">
+                <img
+                    src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85"
+                    alt="Yeni sezon kadın giyim koleksiyonu">
+
+                <div class="slide-content">
+                    <p>MODARUM YENİ SEZON</p>
+                    <h1>Gücünü tarzından al.</h1>
+
+                    <a href="urunler.html">
+                        Koleksiyonu keşfet →
+                    </a>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img
+                    src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1800&q=85"
+                    alt="Kadın sezon koleksiyonu">
+
+                <div class="slide-content">
+                    <p>KADIN KOLEKSİYONU</p>
+                    <h1>Zamansız parçalar.</h1>
+
+                    <a href="urunler.html?kategori=kadin">
+                        Kadın koleksiyonunu gör →
+                    </a>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img
+                    src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1800&q=85"
+                    alt="Erkek sezon koleksiyonu">
+
+                <div class="slide-content">
+                    <p>ERKEK KOLEKSİYONU</p>
+                    <h1>Sade, güçlü, kendine özgü.</h1>
+
+                    <a href="urunler.html?kategori=erkek">
+                        Erkek koleksiyonunu gör →
+                    </a>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img
+                    src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1800&q=85"
+                    alt="Ceket koleksiyonu">
+
+                <div class="slide-content">
+                    <p>DIŞ GİYİM</p>
+                    <h1>Günün güçlü parçası.</h1>
+
+                    <a href="urunler.html?kategori=ceket">
+                        Ceketleri keşfet →
+                    </a>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img
+                    src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=1800&q=85"
+                    alt="Aksesuar koleksiyonu">
+
+                <div class="slide-content">
+                    <p>AKSESUAR</p>
+                    <h1>Detaylar görünümü tamamlar.</h1>
+
+                    <a href="urunler.html?kategori=aksesuar">
+                        Aksesuarları gör →
+                    </a>
+                </div>
+            </article>
+
+            <button
+                id="prevSlide"
+                class="slider-button previous"
+                type="button"
+                aria-label="Önceki slayt">
+                ‹
+            </button>
+
+            <button
+                id="nextSlide"
+                class="slider-button next"
+                type="button"
+                aria-label="Sonraki slayt">
+                ›
+            </button>
+
+            <div
+                id="sliderDots"
+                class="slider-dots"
+                aria-label="Slayt göstergeleri">
+            </div>
+        </section>
+
+        <section class="intro-section">
+            <p>MODARUM’UN SEÇİMLERİ</p>
+            <h2>Kendine yakışanı bul.</h2>
+
+            <a href="urunler.html">
+                Tüm ürünleri incele →
+            </a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <strong>ModaRum</strong>
+        <span>&copy; 2026 ModaRum. Tüm hakları saklıdır.</span>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

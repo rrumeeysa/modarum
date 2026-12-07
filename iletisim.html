@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModaRum | İletişim</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Ana menü">
+            <button
+                id="menuButton"
+                class="menu-button"
+                type="button"
+                aria-label="Menüyü aç">
+                ☰
+            </button>
+
+            <a href="index.html" class="logo">ModaRum</a>
+
+            <div class="header-actions">
+                <button
+    id="themeButton"
+    class="theme-button"
+    type="button"
+    aria-label="Karanlık modu aç">
+    ☾
+</button>
+
+    <button
+        id="searchButton"
+        type="button"
+        aria-label="Ürün ara">
+        ⌕
+    </button>
+
+    <a href="favoriler.html" aria-label="Favoriler">
+    ♡
+</a>
+
+    <a
+        href="sepet.html"
+        aria-label="Sepetim">
+        🛒
+    </a>
+</div>
+
+
+            <ul id="navLinks" class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="urunler.html">Koleksiyon</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a class="active" href="iletisim.html">İletişim</a></li>
+                <li><a href="sepet.html">Sepetim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <p>MODARUM</p>
+            <h1>İletişim</h1>
+            <span>Size yardımcı olmak için buradayız.</span>
+        </section>
+
+        <section class="contact-page">
+            <div class="contact-intro">
+                <p class="detail-category">BİZE ULAŞIN</p>
+
+                <h2>Bir sorunuz mu var?</h2>
+
+                <p>
+                    Ürünler, siparişler veya ModaRum hakkında merak ettiğiniz
+                    her şeyi bize iletebilirsiniz.
+                </p>
+
+                <div class="contact-details">
+                    <div>
+                        <strong>E-posta</strong>
+                        <span>merhaba@modarum.com</span>
+                    </div>
+
+                    <div>
+                        <strong>Telefon</strong>
+                        <span>0850 000 00 00</span>
+                    </div>
+
+                    <div>
+                        <strong>Çalışma saatleri</strong>
+                        <span>Hafta içi 09.00 – 18.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <form id="contactForm" class="contact-form">
+                <label for="contactName">Ad Soyad</label>
+                <input
+                    id="contactName"
+                    type="text"
+                    placeholder="Adınız ve soyadınız"
+                    required>
+
+                <label for="contactEmail">E-posta</label>
+                <input
+                    id="contactEmail"
+                    type="email"
+                    placeholder="ornek@mail.com"
+                    required>
+
+                <label for="contactSubject">Konu</label>
+                <select id="contactSubject" required>
+                    <option value="">Konu seçiniz</option>
+                    <option value="urun">Ürün hakkında</option>
+                    <option value="siparis">Sipariş hakkında</option>
+                    <option value="iade">İade hakkında</option>
+                    <option value="diger">Diğer</option>
+                </select>
+
+                <label for="contactMessage">Mesajınız</label>
+                <textarea
+                    id="contactMessage"
+                    rows="6"
+                    placeholder="Mesajınızı yazınız"
+                    required></textarea>
+
+                <button
+                    class="contact-submit"
+                    type="submit">
+                    Mesaj Gönder
+                </button>
+
+                <p id="contactResult"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <strong>ModaRum</strong>
+        <span>&copy; 2026 ModaRum. Tüm hakları saklıdır.</span>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModaRum | Ürün Detayı</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <button id="menuButton" class="menu-button" type="button">☰</button>
+
+        <a href="index.html" class="logo">ModaRum</a>
+
+        <div class="header-actions">
+            <button
+    id="themeButton"
+    class="theme-button"
+    type="button"
+    aria-label="Karanlık modu aç">
+    ☾
+</button>
+
+    <button
+        id="searchButton"
+        type="button"
+        aria-label="Ürün ara">
+        ⌕
+    </button>
+
+   <a href="favoriler.html" aria-label="Favoriler">
+    ♡
+</a>
+
+    <a
+        href="sepet.html"
+        aria-label="Sepetim">
+        🛒
+    </a>
+</div>
+
+
+        <ul id="navLinks" class="nav-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="urunler.html">Koleksiyon</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+            <li><a href="sepet.html">Sepetim</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="detail-page">
+    <section class="detail-gallery">
+        <img id="detailImageOne" src="" alt="Ürün görseli">
+        <img id="detailImageTwo" src="" alt="Ürün detay görseli">
+    </section>
+
+    <aside class="detail-sidebar">
+        <p id="detailCategory" class="detail-category"></p>
+
+        <h1 id="detailName">Ürün yükleniyor...</h1>
+
+        <p id="detailPrice" class="detail-price"></p>
+
+        <p class="detail-description">
+            ModaRum koleksiyonundan seçilen bu parça, modern görünümü
+            ve zamansız tasarımıyla stilinizi tamamlar.
+        </p>
+
+        <div class="detail-option">
+    <label for="size">Beden</label>
+
+    <select id="size" required>
+        <option value="">Beden seçiniz</option>
+        <option value="34">34</option>
+        <option value="36">36</option>
+        <option value="38">38</option>
+        <option value="40">40</option>
+        <option value="42">42</option>
+    </select>
+</div>
+
+<div class="detail-option">
+    <label for="color">Renk</label>
+
+    <select id="color" required>
+        <option value="">Renk seçiniz</option>
+        <option value="Haki">Haki</option>
+        <option value="Siyah">Siyah</option>
+        <option value="Krem">Krem</option>
+        <option value="Bordo">Bordo</option>
+    </select>
+</div>
+
+<div class="detail-option">
+    <label for="detailQuantity">Adet</label>
+
+    <input
+        id="detailQuantity"
+        type="number"
+        min="1"
+        value="1"
+        required>
+</div>
+
+<div class="detail-actions">
+    <button
+        id="addDetailCart"
+        type="button">
+        Sepete Ekle
+    </button>
+
+    <button
+        id="createOrder"
+        type="button">
+        Sipariş Oluştur
+    </button>
+</div>
+
+<p
+    id="detailMessage"
+    class="detail-message"
+    aria-live="polite">
+</p>
+
+
+        <div class="detail-information">
+            <details>
+                <summary>Ürün Detayları</summary>
+                <p>Özenli dikişler ve günlük kullanıma uygun modern kesim.</p>
+            </details>
+
+            <details>
+                <summary>İçerik ve Bakım</summary>
+                <p>Ürün etiketindeki bakım talimatlarına uyunuz.</p>
+            </details>
+
+            <details>
+                <summary>Kargo ve İade</summary>
+                <p>Ücretsiz kargo ve kolay iade seçenekleri sunulur.</p>
+            </details>
+        </div>
+    </aside>
+</main>
+
+<footer class="site-footer">
+    <strong>ModaRum</strong>
+    <span>&copy; 2026 ModaRum. Tüm hakları saklıdır.</span>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModaRum | Koleksiyon</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Ana menü">
+
+            <button
+                id="menuButton"
+                class="menu-button"
+                type="button"
+                aria-label="Menüyü aç">
+                ☰
+            </button>
+
+            <a href="index.html" class="logo">ModaRum</a>
+
+            <div class="header-actions">
+
+            <button
+    id="themeButton"
+    class="theme-button"
+    type="button"
+    aria-label="Karanlık modu aç">
+    ☾
+</button>
+    
+    <button
+        id="searchButton"
+        type="button"
+        aria-label="Ürün ara">
+        ⌕
+    </button>
+    
+
+   <a href="favoriler.html" aria-label="Favoriler">
+    ♡
+</a>
+
+    <a
+        href="sepet.html"
+        aria-label="Sepetim">
+        🛒
+    </a>
+</div>
+
+
+            <ul id="navLinks" class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a class="active" href="urunler.html">Koleksiyon</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+                <li><a href="sepet.html">Sepetim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <p>MODARUM KOLEKSİYONU</p>
+            <h1>Sezonun parçaları</h1>
+            <span>Tarzına eşlik edecek parçaları keşfet.</span>
+        </section>
+
+        <section class="collection-section">
+            <div class="collection-toolbar">
+                <strong>ModaRum Koleksiyonu</strong>
+
+                <div class="filters">
+                    <input
+                        id="searchInput"
+                        type="search"
+                        placeholder="Ürün veya kategori ara..."
+                        aria-label="Ürün veya kategori ara">
+
+                    <select
+                        id="categoryFilter"
+                        aria-label="Kategori seç">
+                        <option value="all">Tüm kategoriler</option>
+                        <option value="kadin">Kadın</option>
+                        <option value="erkek">Erkek</option>
+                        <option value="ceket">Ceket</option>
+                        <option value="pantolon">Pantolon</option>
+                        <option value="elbise">Elbise</option>
+                        <option value="aksesuar">Aksesuar</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="productGrid" class="collection-grid">
+
+                <a
+                    class="collection-card"
+                    data-category="ceket"
+                    data-name="Haki Kadife Blazer"
+                    href="urun-detay.html?urun=haki-blazer">
+
+                    <img
+                        src="images/haki_kadife1.avif"
+                        alt="Haki kadife blazer">
+
+                    <div>
+                        <small>CEKET</small>
+                        <h2>Haki Kadife Blazer</h2>
+                        <p>2.499,90 TL</p>
+                    </div>
+                </a>
+
+                <a
+                    class="collection-card"
+                    data-category="ceket"
+                    data-name="Kruvaze Siyah Ceket"
+                    href="urun-detay.html?urun=siyah-ceket">
+
+                    <img
+                        src="images/kruvaze_ceket.avif"
+                        alt="Kruvaze siyah ceket">
+
+                    <div>
+                        <small>CEKET</small>
+                        <h2>Kruvaze Siyah Ceket</h2>
+                        <p>2.199,90 TL</p>
+                    </div>
+                </a>
+
+                <a
+                    class="collection-card"
+                    data-category="kadin"
+                    data-name="Oversize Krem Gömlek"
+                    href="urun-detay.html?urun=krem-gomlek">
+
+                    <img
+                        src="images/oversizekremgömlek1.jpg"
+                        alt="Oversize krem gömlek">
+
+                    <div>
+                        <small>KADIN</small>
+                        <h2>Oversize Krem Gömlek</h2>
+                        <p>999,90 TL</p>
+                    </div>
+                </a>
+
+                <a
+                    class="collection-card"
+                    data-category="pantolon"
+                    data-name="Palazzo Kumaş Pantolon"
+                    href="urun-detay.html?urun=palazzo-pantolon">
+
+                    <img
+                        src="images/palazzopantolon1.jpg"
+                        alt="Palazzo kumaş pantolon">
+
+                    <div>
+                        <small>PANTOLON</small>
+                        <h2>Palazzo Kumaş Pantolon</h2>
+                        <p>1.299,90 TL</p>
+                    </div>
+                </a>
+
+                <a
+                    class="collection-card"
+                    data-category="elbise"
+                    data-name="Saten Midi Elbise"
+                    href="urun-detay.html?urun=saten-elbise">
+
+                    <img
+                        src="images/satenmidielbise1.webp"
+                        alt="Saten midi elbise">
+
+                    <div>
+                        <small>ELBİSE</small>
+                        <h2>Saten Midi Elbise</h2>
+                        <p>1.699,90 TL</p>
+                    </div>
+                </a>
+
+                <a
+                    class="collection-card"
+                    data-category="erkek"
+                    data-name="Triko Polo Kazak"
+                    href="urun-detay.html?urun=triko-kazak">
+
+                    <img
+                        src="images/kazak1.webp"
+                        alt="Triko polo kazak">
+
+                    <div>
+                        <small>ERKEK</small>
+                        <h2>Triko Polo Kazak</h2>
+                        <p>1.099,90 TL</p>
+                    </div>
+                </a>
+
+                <a
+                    class="collection-card"
+                    data-category="aksesuar"
+                    data-name="Deri Omuz Çantası"
+                    href="urun-detay.html?urun=deri-canta">
+
+                    <img
+                        src="images/dericanta1.webp"
+                        alt="Deri omuz çantası">
+
+                    <div>
+                        <small>AKSESUAR</small>
+                        <h2>Deri Omuz Çantası</h2>
+                        <p>1.499,90 TL</p>
+                    </div>
+                </a>
+
+                <a
+                    class="collection-card"
+                    data-category="aksesuar"
+                    data-name="Süet Bilekte Bot"
+                    href="urun-detay.html?urun=suet-bot">
+
+                    <img
+                        src="images/bilekte_bot1.avif"
+                        alt="Süet bilekte bot">
+
+                    <div>
+                        <small>AKSESUAR</small>
+                        <h2>Süet Bilekte Bot</h2>
+                        <p>1.899,90 TL</p>
+                    </div>
+                </a>
+
+            </div>
+
+            <p id="emptyProducts" class="empty-products">
+                Aramanıza uygun ürün bulunamadı.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <strong>ModaRum</strong>
+        <span>&copy; 2026 ModaRum. Tüm hakları saklıdır.</span>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModaRum | Ödeme</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <button id="menuButton" class="menu-button" type="button">☰</button>
+
+        <a href="index.html" class="logo">ModaRum</a>
+
+        <div class="header-actions">
+            <button
+    id="themeButton"
+    class="theme-button"
+    type="button"
+    aria-label="Karanlık modu aç">
+    ☾
+</button>
+
+    <button
+        id="searchButton"
+        type="button"
+        aria-label="Ürün ara">
+        ⌕
+    </button>
+
+    <a href="favoriler.html" aria-label="Favoriler">
+    ♡
+</a>
+
+    <a
+        href="sepet.html"
+        aria-label="Sepetim">
+        🛒
+    </a>
+</div>
+
+
+        <ul id="navLinks" class="nav-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="urunler.html">Koleksiyon</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+            <li><a href="sepet.html">Sepetim</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-title">
+        <p>MODARUM</p>
+        <h1>Ödeme</h1>
+        <span>Siparişinizi tamamlamak üzeresiniz.</span>
+    </section>
+
+    <section class="payment-layout">
+        <form id="paymentForm" class="payment-form">
+            <h2>Teslimat Bilgileri</h2>
+
+            <label for="customerName">Ad Soyad</label>
+            <input id="customerName" type="text" required>
+
+            <label for="customerPhone">Telefon</label>
+            <input id="customerPhone" type="tel" required>
+
+            <label for="city">İl</label>
+            <input id="city" type="text" required>
+
+            <label for="district">İlçe</label>
+            <input id="district" type="text" required>
+
+            <label for="address">Açık Adres</label>
+            <textarea id="address" rows="5" required></textarea>
+
+            <h2>Ödeme Bilgileri</h2>
+
+            <label for="cardNumber">Kart Numarası</label>
+            <input
+                id="cardNumber"
+                type="text"
+                maxlength="19"
+                placeholder="0000 0000 0000 0000"
+                required
+            >
+
+            <div class="payment-fields">
+                <div>
+                    <label for="cardDate">Son Kullanma</label>
+                    <input id="cardDate" type="text" placeholder="AA/YY" required>
+                </div>
+
+                <div>
+                    <label for="cardCvv">CVV</label>
+                    <input id="cardCvv" type="password" maxlength="3" required>
+                </div>
+            </div>
+
+            <button class="complete-order-button" type="submit">
+                Siparişi Tamamla
+            </button>
+
+            <p id="paymentMessage"></p>
+        </form>
+
+        <aside class="payment-summary">
+            <h2>Sipariş Özeti</h2>
+
+            <div id="paymentItems"></div>
+
+            <hr>
+
+            <div class="summary-total">
+                <span>Genel Toplam</span>
+                <strong id="paymentTotal">0,00 TL</strong>
+            </div>
+        </aside>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <strong>ModaRum</strong>
+    <span>&copy; 2026 ModaRum. Tüm hakları saklıdır.</span>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
